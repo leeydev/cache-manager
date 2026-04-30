@@ -9,11 +9,18 @@ Professional cache-manager library.
 
 ## Installation
 ```bash
-# Install
+npm install cache-manager
 ```
 
 ## Usage
-```bash
-# Use it
+```javascript
+const lib = require('cache-manager');
 ```
 
+## Testing
+```bash
+npm test
+```
+
+## License
+MIT
